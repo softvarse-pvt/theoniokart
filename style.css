@@ -240,7 +240,7 @@ select {
   bottom: -70px;
   width: 48%;
   background: transparent;
-  overflow: hidden
+  pointer-events: none
 }
 
 .orb {

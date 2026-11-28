@@ -15,7 +15,7 @@ Text Domain: the-onio-kart
   --neon: #c8f36a;
   --cyan: #2458ff;
   --line: #dde1d8;
-  --max: 1180px;
+  --max: 1320px;
 }
 
 * {
@@ -52,8 +52,40 @@ select {
 }
 
 .shell {
-  width: min(var(--max), calc(100% - 48px));
-  margin: auto
+  width: 100%;
+  max-width: var(--max);
+  padding-inline: 12px;
+  margin-inline: auto
+}
+
+@media(min-width:576px) {
+  .shell {
+    max-width: 540px
+  }
+}
+
+@media(min-width:768px) {
+  .shell {
+    max-width: 720px
+  }
+}
+
+@media(min-width:992px) {
+  .shell {
+    max-width: 960px
+  }
+}
+
+@media(min-width:1200px) {
+  .shell {
+    max-width: 1140px
+  }
+}
+
+@media(min-width:1400px) {
+  .shell {
+    max-width: var(--max)
+  }
 }
 
 .site-header {
@@ -522,11 +554,6 @@ select {
 }
 
 @media(max-width:850px) {
-  .shell {
-    width: min(100% - 32px, var(--max));
-    margin-inline: auto
-  }
-
   .site-header {
     height: 68px
   }
@@ -660,10 +687,6 @@ select {
 }
 
 @media(max-width:480px) {
-  .shell {
-    width: calc(100% - 24px)
-  }
-
   .brand {
     font-size: 20px
   }
@@ -736,10 +759,6 @@ select {
 }
 
 @media(min-width:851px) and (max-width:1100px) {
-  .shell {
-    width: calc(100% - 48px)
-  }
-
   .nav {
     gap: 16px
   }

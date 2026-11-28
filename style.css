@@ -249,8 +249,9 @@ select {
   height: 410px;
   border: 76px solid var(--neon);
   border-radius: 50%;
-  right: -25px;
-  top: -10px;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
   box-shadow: 0 0 0 70px #171b23, inset 0 0 0 120px #171b23
 }
 

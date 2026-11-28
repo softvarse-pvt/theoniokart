@@ -215,7 +215,8 @@ select {
   display: flex;
   align-items: center;
   border-bottom: 0;
-  overflow: hidden
+  overflow: hidden;
+  position: relative
 }
 
 .hero-grid {
@@ -433,6 +434,12 @@ select {
   grid-template-columns: 1fr 1fr;
   gap: 70px;
   align-items: center
+}
+
+.split > *,
+.grid-3 > *,
+.product-grid > * {
+  min-width: 0
 }
 
 .big-copy {
@@ -658,7 +665,7 @@ select {
     font-size: 9px
   }
 
-  .section [style*="grid-template-columns:repeat(3"] {
+  .section [style*="grid-template-columns"] {
     grid-template-columns: 1fr !important
   }
 

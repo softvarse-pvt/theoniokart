@@ -18,7 +18,9 @@ Keep the Local site domain and WordPress `home` / `siteurl` values identical. Co
 
 Configure these in **Appearance → Customize → Booking & Payments**:
 
-- Calendly event URL
+- Calendly event URL (defaults to `https://calendly.com/softvarse/30min`). Consultation buttons open its scheduling popup; the `/book` page also keeps an inline scheduler.
 - PayPal hosted checkout URL
 
-Until configured, the booking and checkout interfaces show setup guidance and link to Contact instead of opening placeholder URLs.
+The Calendly event must be active and have availability configured. If no Calendly URL is available, consultation buttons continue to the `/book` page.
+
+Until PayPal is configured, checkout shows setup guidance and links to Contact instead of opening a placeholder URL.
